@@ -4,7 +4,7 @@ A text-and-image adventure game about earning a Master's in Digital Media at UCF
 
 ![The Plan of Study start screen next to a classroom where a pixel-art mage appears in a burst of sparkles](screenshots/preview.png)
 
-**▶ [Play it in your browser](https://magisilitilia.github.io/humphreys-scavenger-hunt/)** · **[View the sketch in the p5.js editor](https://editor.p5js.org/alissa.barendse/sketches)** ✏️
+**▶ [Play it in your browser](https://magisilitilia.github.io/adventure-game/)** · **[View the sketch in the p5.js editor](https://editor.p5js.org/alissa.barendse/sketches)** ✏️
 
 *Project 1: Adventure Game · Programming for Digital Media · UCF Digital Media MA · Fall 2026*
 
@@ -56,7 +56,7 @@ sparkle.mp3              sparkle sound effect
 
 ## Run it yourself
 
-The easiest way is the [live version](https://magisilitilia.github.io/humphreys-scavenger-hunt/) or the p5.js editor link above.
+The easiest way is the [live version](https://magisilitilia.github.io/adventure-game/) or the p5.js editor link above.
 
 To run it locally, the files have to be served from a local web server (browsers block loading images straight from your hard drive). In VS Code, install the **Live Server** extension, open this folder, right-click `index.html`, and choose **Open with Live Server**.
 
