@@ -4,7 +4,7 @@ A text-and-image adventure game about earning a Master's in Digital Media at UCF
 
 ![The Plan of Study start screen next to a classroom where a pixel-art mage appears in a burst of sparkles](screenshots/preview.png)
 
-**▶ [Play it in your browser](https://magisilitilia.github.io/adventure-game/)** · **[View the sketch in the p5.js editor](https://editor.p5js.org/alissa.barendse/sketches)** ✏️
+**▶ [Play it in your browser](https://magisilitilia.github.io/adventure-game/)** · **[View the sketch in the p5.js editor](https://editor.p5js.org/alissa.barendse/sketches/SkyAE8bjN)**
 
 *Project 1: Adventure Game · Programming for Digital Media · UCF Digital Media MA · Fall 2026*
 
