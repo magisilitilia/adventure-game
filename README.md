@@ -64,5 +64,7 @@ To run it locally, the files have to be served from a local web server (browsers
 
 - Built with [p5.js](https://p5js.org/) and [p5.sound](https://p5js.org/reference/p5.sound/)
 - Fonts: Montserrat and Masonic Lodge via Adobe Fonts
-- ✏️ Mage portraits and scroll art: add who made them, or which tool, here
-- ✏️ Music and sound effects: add sources here
+
+## AI usage
+- Claude code was used as a partner and an instructor for this project. All code was retyped into the p5js web editor to ensure that every line was reviewed.
+- Mage portraits were generated using Gemini Nano Banana
